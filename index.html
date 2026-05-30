@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Will G. Larison, MD — Diagnostic Radiology | Portland, OR</title>
+<meta name="description" content="Will G. Larison, MD is a board-certified diagnostic radiologist in Portland, Oregon, subspecialized in abdominal imaging, prostate and rectal MRI, and ultrasound-guided procedures." />
+<meta name="author" content="Will G. Larison, MD" />
+<meta name="theme-color" content="#0b4f8a" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Will G. Larison, MD — Diagnostic Radiology" />
+<meta property="og:description" content="Board-certified diagnostic radiologist in Portland, Oregon, subspecialized in abdominal imaging." />
+<meta property="og:locale" content="en_US" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b4f8a'/%3E%3Ctext x='50' y='67' font-family='Georgia,serif' font-size='46' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EWL%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --navy:#0b4f8a;
+    --navy-deep:#083a66;
+    --blue:#1565a8;
+    --teal:#0e9c8e;
+    --teal-soft:#13b7a6;
+    --ink:#1b2a3a;
+    --slate:#51647a;
+    --slate-light:#7387a0;
+    --line:#e3ebf3;
+    --tint:#f3f8fc;
+    --tint-2:#eaf3fa;
+    --white:#ffffff;
+    --shadow:0 1px 2px rgba(11,79,138,.05),0 8px 30px rgba(11,79,138,.07);
+    --shadow-lg:0 18px 50px rgba(11,79,138,.13);
+    --radius:16px;
+    --maxw:1120px;
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:var(--blue);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  img{max-width:100%;display:block;}
+  h1,h2,h3{line-height:1.15;color:var(--ink);margin:0;}
+  .container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--teal);margin:0 0 14px;
+  }
+  section{padding:84px 0;}
+  .section-tint{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  h2.section-title{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.01em;}
+  .lead{color:var(--slate);font-size:1.08rem;max-width:62ch;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.82);
+    backdrop-filter:saturate(180%) blur(12px);
+    -webkit-backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink);}
+  .brand:hover{text-decoration:none;}
+  .brand .mono{
+    width:40px;height:40px;border-radius:11px;flex:none;
+    display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:600;font-size:1.02rem;
+    background:linear-gradient(135deg,var(--navy),var(--teal));
+    box-shadow:0 4px 14px rgba(11,79,138,.28);
+  }
+  .brand .bname{display:flex;flex-direction:column;line-height:1.1;}
+  .brand .bname b{font-size:1.02rem;letter-spacing:-.01em;}
+  .brand .bname span{font-size:.72rem;font-weight:600;color:var(--slate-light);letter-spacing:.04em;text-transform:uppercase;}
+  nav.links{display:flex;align-items:center;gap:30px;}
+  nav.links a{color:var(--slate);font-weight:500;font-size:.95rem;}
+  nav.links a:hover{color:var(--navy);text-decoration:none;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-weight:600;font-size:.95rem;border-radius:999px;padding:11px 22px;
+    border:1px solid transparent;cursor:pointer;transition:transform .12s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(11,79,138,.25);}
+  .btn-primary:hover{background:var(--navy-deep);text-decoration:none;transform:translateY(-1px);}
+  .btn-ghost{background:#fff;color:var(--navy);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--navy);text-decoration:none;}
+  .nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px;}
+  .nav-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.25s;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 480px at 88% -10%,rgba(19,183,166,.14),transparent 60%),
+      radial-gradient(900px 540px at 8% 0%,rgba(21,101,168,.12),transparent 55%),
+      linear-gradient(180deg,#fbfdff,#ffffff);
+    border-bottom:1px solid var(--line);
+  }
+  .hero .container{padding-top:78px;padding-bottom:78px;}
+  .hero-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:54px;align-items:center;}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.3rem,5.4vw,3.55rem);letter-spacing:-.02em;}
+  .hero .role{font-size:1.18rem;color:var(--navy);font-weight:600;margin-top:10px;}
+  .hero p.intro{color:var(--slate);font-size:1.1rem;margin:20px 0 30px;max-width:54ch;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;}
+  .cred-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;}
+  .chip{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:8px 15px;font-size:.86rem;font-weight:600;color:var(--ink);box-shadow:var(--shadow);
+  }
+  .chip svg{width:15px;height:15px;color:var(--teal);}
+
+  /* monogram card */
+  .portrait{display:grid;place-items:center;}
+  .mono-card{
+    position:relative;width:100%;max-width:340px;aspect-ratio:1/1.08;border-radius:24px;
+    background:linear-gradient(155deg,var(--navy) 0%,#0c5e92 48%,var(--teal) 130%);
+    box-shadow:var(--shadow-lg);display:grid;place-items:center;overflow:hidden;
+  }
+  .mono-card::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(420px 220px at 78% 8%,rgba(255,255,255,.22),transparent 60%),
+      repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px);
+  }
+  .mono-card .ring{position:absolute;width:118%;height:118%;border:1px solid rgba(255,255,255,.16);border-radius:50%;}
+  .mono-card .ring.two{width:92%;height:92%;border-color:rgba(255,255,255,.13);}
+  .mono-glyph{position:relative;text-align:center;color:#fff;}
+  .mono-glyph .wl{font-family:var(--serif);font-weight:600;font-size:5.4rem;line-height:1;letter-spacing:.02em;}
+  .mono-glyph .nm{margin-top:14px;font-size:.82rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.9;}
+  .mono-glyph .nm small{display:block;letter-spacing:.14em;opacity:.72;font-weight:500;margin-top:6px;}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr;gap:26px;max-width:760px;}
+  .about-grid p{color:var(--slate);font-size:1.08rem;margin:0;}
+  .about-grid p strong{color:var(--ink);}
+
+  /* ---------- Expertise ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+    box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .2s ease,border-color .2s;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#cfe0ee;}
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;
+    background:var(--tint-2);color:var(--navy);
+  }
+  .card .ico svg{width:23px;height:23px;}
+  .card h3{font-size:1.06rem;margin-bottom:7px;letter-spacing:-.01em;}
+  .card p{color:var(--slate);font-size:.95rem;margin:0;}
+  .proc{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .proc .label{font-weight:600;color:var(--ink);font-size:.95rem;margin-right:4px;}
+  .tag{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 13px;font-size:.88rem;color:var(--slate);font-weight:500;}
+
+  /* ---------- Timeline ---------- */
+  .timeline{margin-top:42px;position:relative;display:grid;gap:8px;}
+  .tl-item{display:grid;grid-template-columns:150px 1fr;gap:26px;position:relative;padding:18px 0;border-top:1px solid var(--line);}
+  .tl-item:first-child{border-top:0;}
+  .tl-year{font-family:var(--serif);font-weight:600;color:var(--navy);font-size:1.26rem;}
+  .tl-stage{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-top:4px;}
+  .tl-body h3{font-size:1.08rem;margin-bottom:3px;}
+  .tl-body p{margin:0;color:var(--slate);font-size:.96rem;}
+
+  /* ---------- Affiliations ---------- */
+  .aff-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:40px;}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);}
+  .panel h3{font-size:1.05rem;margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+  .panel h3 svg{width:20px;height:20px;color:var(--teal);flex:none;}
+  .panel ul{list-style:none;margin:0;padding:0;display:grid;gap:13px;}
+  .panel li{display:flex;gap:12px;color:var(--slate);font-size:.98rem;align-items:flex-start;}
+  .panel li b{color:var(--ink);font-weight:600;}
+  .panel li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-top:9px;}
+  .mem-badge{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--tint);}
+  .mem-badge .m-ico{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;}
+  .mem-badge .m-ico svg{width:21px;height:21px;}
+  .mem-badge p{margin:0;font-size:.95rem;color:var(--slate);}
+  .mem-badge p b{color:var(--ink);display:block;font-size:1rem;}
+
+  /* ---------- Contact ---------- */
+  .loc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px;}
+  .loc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);}
+  .loc h3{font-size:1.08rem;margin-bottom:6px;}
+  .loc .sub{color:var(--teal);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px;}
+  .loc .row{display:flex;gap:11px;align-items:flex-start;color:var(--slate);margin-bottom:11px;font-size:.97rem;}
+  .loc .row svg{width:18px;height:18px;color:var(--navy);flex:none;margin-top:3px;}
+  .loc a{font-weight:600;}
+  .contact-note{margin-top:30px;font-size:.92rem;color:var(--slate-light);max-width:70ch;}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--navy-deep);color:#cfe0ef;padding:54px 0 30px;}
+  footer .f-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start;}
+  footer .f-brand{display:flex;align-items:center;gap:13px;color:#fff;font-weight:700;}
+  footer .f-brand .mono{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-family:var(--serif);font-weight:600;background:linear-gradient(135deg,#1565a8,var(--teal));}
+  footer .f-brand span{font-size:.74rem;font-weight:500;color:#9fc0dc;text-transform:uppercase;letter-spacing:.08em;}
+  footer nav{display:flex;gap:24px;flex-wrap:wrap;}
+  footer nav a{color:#cfe0ef;font-size:.94rem;font-weight:500;}
+  footer nav a:hover{color:#fff;}
+  .f-line{border:0;border-top:1px solid rgba(255,255,255,.12);margin:30px 0 22px;}
+  .f-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.84rem;color:#9fc0dc;}
+  .f-disclaimer{max-width:64ch;line-height:1.55;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:38px;}
+    .portrait{order:-1;}
+    .mono-card{max-width:260px;}
+    .cards{grid-template-columns:1fr 1fr;}
+    .aff-grid{grid-template-columns:1fr;}
+    .loc-grid{grid-template-columns:1fr;}
+    nav.links{
+      position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:0;padding:8px 0;box-shadow:var(--shadow-lg);
+      display:none;
+    }
+    nav.links.open{display:flex;}
+    nav.links a{padding:13px 24px;border-bottom:1px solid var(--tint);}
+    nav.links .btn{margin:12px 24px;justify-content:center;}
+    .nav-toggle{display:block;}
+  }
+  @media (max-width:540px){
+    section{padding:60px 0;}
+    .cards{grid-template-columns:1fr;}
+    .tl-item{grid-template-columns:74px 1fr;gap:16px;}
+    .tl-year{font-size:1.05rem;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+
+  /* reveal on scroll */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  :focus-visible{outline:3px solid rgba(14,156,142,.5);outline-offset:2px;border-radius:6px;}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="Will G. Larison, MD — home">
+      <span class="mono" aria-hidden="true">WL</span>
+      <span class="bname"><b>Will&nbsp;G.&nbsp;Larison,&nbsp;MD</b><span>Diagnostic Radiology</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#training">Training</a>
+      <a href="#affiliations">Affiliations</a>
+      <a href="#contact">Locations</a>
+      <a class="btn btn-primary" href="tel:+15032162171">Call to schedule</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0;">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Board-Certified Diagnostic Radiologist · Portland, Oregon</p>
+          <h1>Will G. Larison,&nbsp;MD</h1>
+          <p class="role">Diagnostic Radiology — Subspecialty in Abdominal Imaging</p>
+          <p class="intro">A fellowship-trained radiologist focused on abdominal imaging, with particular expertise in prostate and rectal MRI. Dedicated to clear, consultative reads that help referring physicians and their patients make confident decisions.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">View locations &amp; scheduling</a>
+            <a class="btn btn-ghost" href="#about">About Dr. Larison</a>
+          </div>
+          <div class="cred-row">
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>ABR Board Certified</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg>Society of Abdominal Radiology</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Portland, OR</span>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="mono-card" role="img" aria-label="Monogram for Will G. Larison, MD">
+            <span class="ring" aria-hidden="true"></span>
+            <span class="ring two" aria-hidden="true"></span>
+            <div class="mono-glyph">
+              <div class="wl">WL</div>
+              <div class="nm">Will&nbsp;G.&nbsp;Larison,&nbsp;MD<small>Diagnostic Radiology</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <p class="eyebrow reveal">About</p>
+      <h2 class="section-title reveal">A consultative approach to diagnostic imaging</h2>
+      <div class="about-grid" style="margin-top:26px;">
+        <p class="reveal">Dr. Will Larison is a diagnostic radiologist based in Portland, Oregon, with a subspecialty focus in <strong>abdominal imaging</strong>. A member of the Society of Abdominal Radiology, he is sub-specialized in <strong>prostate and rectal MRI</strong>.</p>
+        <p class="reveal">His additional professional interests include <strong>female pelvic MRI</strong>, <strong>pediatric radiology</strong>, and <strong>ultrasound-guided procedures</strong>. He practices with The Radiology Group (TRG) and Providence Medical Group — Oregon, interpreting studies at Providence Diagnostic Imaging — St. Vincent and the Center for Medical Imaging.</p>
+        <p class="reveal">A Portland-area native of training, Dr. Larison completed medical school at Oregon Health &amp; Science University before residency and an abdominal imaging &amp; intervention fellowship at the University of Wisconsin. He brings academic-level subspecialty expertise to the outpatient and hospital settings he serves.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section id="expertise" class="section-tint">
+    <div class="container">
+      <p class="eyebrow reveal">Areas of Expertise</p>
+      <h2 class="section-title reveal">Subspecialty focus &amp; clinical interests</h2>
+      <p class="lead reveal" style="margin-top:14px;">Fellowship-trained in abdominal imaging and intervention, with a concentration in advanced pelvic MRI and image-guided procedures.</p>
+
+      <div class="cards">
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="1.4" fill="currentColor" stroke="none"/><circle cx="14" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="10" cy="17" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+          <h3>Abdominal Imaging</h3>
+          <p>Subspecialty interpretation of CT and MRI of the abdomen and pelvis, including oncologic and inflammatory disease.</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <h3>Prostate &amp; Rectal MRI</h3>
+          <p>Sub-specialized, structured-report MRI for prostate and rectal evaluation to guide staging and treatment.</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <h3>Female Pelvic MRI</h3>
+          <p>High-resolution MRI of the female pelvis for benign and complex gynecologic conditions.</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><path d="M9 10c1 1.5 5 1.5 6 0"/></svg></div>
+          <h3>Pediatric Radiology</h3>
+          <p>Imaging tailored to younger patients with attention to technique and dose stewardship.</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5v6a8 8 0 0016 0V5"/><path d="M12 19v2"/><circle cx="12" cy="21" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+          <h3>Ultrasound-Guided Procedures</h3>
+          <p>Image-guided biopsies and interventions performed with precision and patient comfort in mind.</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2 5 4-12 2 7h6"/></svg></div>
+          <h3>Diagnostic Consultation</h3>
+          <p>Clear, actionable reporting and direct communication with referring clinicians and care teams.</p>
+        </div>
+      </div>
+
+      <div class="proc reveal">
+        <span class="label">Common studies:</span>
+        <span class="tag">CT of the Abdomen / Pelvis</span>
+        <span class="tag">Magnetic Resonance Imaging (MRI)</span>
+        <span class="tag">Ultrasound</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training">
+    <div class="container">
+      <p class="eyebrow reveal">Education &amp; Training</p>
+      <h2 class="section-title reveal">Academic foundation</h2>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div><div class="tl-year">2013</div><div class="tl-stage">Medical School</div></div>
+          <div class="tl-body"><h3>Doctor of Medicine</h3><p>Oregon Health &amp; Science University School of Medicine — Portland, OR</p></div>
+        </div>
+        <div class="tl-item reveal">
+          <div><div class="tl-year">2014</div><div class="tl-stage">Internship</div></div>
+          <div class="tl-body"><h3>Internal Medicine Internship</h3><p>Providence St. Vincent Medical Center — Portland, OR</p></div>
+        </div>
+        <div class="tl-item reveal">
+          <div><div class="tl-year">2018</div><div class="tl-stage">Residency</div></div>
+          <div class="tl-body"><h3>Diagnostic Radiology Residency</h3><p>University of Wisconsin Hospitals &amp; School of Medicine and Public Health — Madison, WI</p></div>
+        </div>
+        <div class="tl-item reveal">
+          <div><div class="tl-year">2019</div><div class="tl-stage">Fellowship</div></div>
+          <div class="tl-body"><h3>Abdominal Imaging &amp; Intervention Fellowship</h3><p>University of Wisconsin School of Medicine and Public Health — Madison, WI</p></div>
+        </div>
+        <div class="tl-item reveal">
+          <div><div class="tl-year">2019</div><div class="tl-stage">Certification</div></div>
+          <div class="tl-body"><h3>Board Certification</h3><p>American Board of Radiology — Diagnostic Radiology</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFFILIATIONS -->
+  <section id="affiliations" class="section-tint">
+    <div class="container">
+      <p class="eyebrow reveal">Affiliations &amp; Memberships</p>
+      <h2 class="section-title reveal">Where Dr. Larison practices</h2>
+      <div class="aff-grid">
+        <div class="panel reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>Practice Groups</h3>
+          <ul>
+            <li><span><b>The Radiology Group (TRG), LLC</b> — one of Oregon's largest subspecialty radiology groups</span></li>
+            <li><span><b>Providence Medical Group — Oregon</b></span></li>
+            <li><span><b>Center for Medical Imaging (CMI)</b> — outpatient imaging, Portland metro</span></li>
+          </ul>
+          <h3 style="margin-top:26px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg>Affiliated Hospitals</h3>
+          <ul>
+            <li><span>Providence St. Vincent Medical Center</span></li>
+            <li><span>Providence Newberg Medical Center</span></li>
+            <li><span>Providence Seaside Hospital</span></li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0112 0v1"/></svg>Professional Membership</h3>
+          <div class="mem-badge" style="margin-bottom:14px;">
+            <span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg></span>
+            <p><b>Society of Abdominal Radiology</b>Member — focused on prostate &amp; rectal MRI</p>
+          </div>
+          <div class="mem-badge">
+            <span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <p><b>American Board of Radiology</b>Board certified in Diagnostic Radiology</p>
+          </div>
+          <p style="margin-top:18px;color:var(--slate);font-size:.95rem;">Languages spoken: <b style="color:var(--ink);">English</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <p class="eyebrow reveal">Locations &amp; Scheduling</p>
+      <h2 class="section-title reveal">Where to find care</h2>
+      <p class="lead reveal" style="margin-top:14px;">Dr. Larison reads at the following Providence imaging locations in Portland. Please use the numbers below to schedule or ask about a study.</p>
+
+      <div class="loc-grid">
+        <div class="loc reveal">
+          <div class="sub">Diagnostic Imaging</div>
+          <h3>Providence Diagnostic Imaging — St. Vincent</h3>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>9400 SW Barnes Road, Suite 150<br/>Portland, OR 97225</span></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><span>Scheduling: <a href="tel:+15032162171">(503) 216-2171</a></span></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><a href="https://www.google.com/maps/place/9400+Southwest+Barnes+Road,+Portland,+OR+97225/" target="_blank" rel="noopener">Get directions</a></span></div>
+        </div>
+        <div class="loc reveal">
+          <div class="sub">Women's Imaging</div>
+          <h3>Providence St. Vincent — Ruth J. Spear Breast Center</h3>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>9205 SW Barnes Road<br/>Portland, OR 97225</span></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 10a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><span>Scheduling: <a href="tel:+15032162167">(503) 216-2167</a></span></div>
+          <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><a href="https://www.google.com/maps/place/9205+Southwest+Barnes+Road,+Portland,+OR+97225/" target="_blank" rel="noopener">Get directions</a></span></div>
+        </div>
+      </div>
+
+      <p class="contact-note reveal">This site is a professional profile for Dr. Will G. Larison and is provided for informational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. For appointments, referrals, or medical questions, please contact the imaging center directly or speak with your physician.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <span class="mono">WL</span>
+        <div>Will G. Larison, MD<br/><span>Diagnostic Radiology · Portland, OR</span></div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#training">Training</a>
+        <a href="#affiliations">Affiliations</a>
+        <a href="#contact">Locations</a>
+      </nav>
+    </div>
+    <hr class="f-line" />
+    <div class="f-bottom">
+      <p class="f-disclaimer">Informational profile only — not medical advice. Imaging services provided through The Radiology Group (TRG) and Providence Health &amp; Services.</p>
+      <p>&copy; <span id="yr"></span> Will G. Larison, MD</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  (function(){
+    var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+    if(t&&l){
+      t.addEventListener('click',function(){
+        var open=l.classList.toggle('open');
+        t.setAttribute('aria-expanded',open?'true':'false');
+      });
+      l.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click',function(){l.classList.remove('open');t.setAttribute('aria-expanded','false');});
+      });
+    }
+    // Year
+    document.getElementById('yr').textContent=new Date().getFullYear();
+    // Reveal on scroll
+    var els=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+      },{threshold:.12});
+      els.forEach(function(el){io.observe(el);});
+    }else{els.forEach(function(el){el.classList.add('in');});}
+  })();
+</script>
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Physician",
+  "name":"Will G. Larison, MD",
+  "medicalSpecialty":"Radiology",
+  "description":"Board-certified diagnostic radiologist in Portland, Oregon, subspecialized in abdominal imaging, prostate and rectal MRI, female pelvic MRI, pediatric radiology, and ultrasound-guided procedures.",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"9400 SW Barnes Road, Suite 150",
+    "addressLocality":"Portland",
+    "addressRegion":"OR",
+    "postalCode":"97225",
+    "addressCountry":"US"
+  },
+  "telephone":"+1-503-216-2171",
+  "knowsLanguage":"en",
+  "alumniOf":[
+    {"@type":"CollegeOrUniversity","name":"Oregon Health & Science University School of Medicine"},
+    {"@type":"CollegeOrUniversity","name":"University of Wisconsin School of Medicine and Public Health"}
+  ],
+  "memberOf":{"@type":"Organization","name":"Society of Abdominal Radiology"}
+}
+</script>
+
+</body>
+</html>
